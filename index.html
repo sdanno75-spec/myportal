@@ -101,7 +101,7 @@ footer { color: var(--sub); font-size: .8rem; border-top: 1px solid var(--line);
 
   <div id="shelves" style="display:grid;gap:28px"></div>
 
-  <footer>2026年11月30日 時点。アプリを新しく公開したら、この一覧への追加を Claude に頼んでください。</footer>
+  <footer>2026年12月31日 時点。アプリを新しく公開したら、この一覧への追加を Claude に頼んでください。</footer>
 </div>
 
 <script>
@@ -109,12 +109,14 @@ const USER = "sdanno75-spec";
 const ICONS = {
   math: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h7M7.5 3.5v7M14 5l6 6M20 5l-6 6M4 17h7M14 15h6M14 19h6"/></svg>',
   golf: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21V3l9 4-9 4"/><ellipse cx="12" cy="20" rx="8" ry="1.6"/></svg>',
-  hand: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3.5 9.5c5 1.5 12 1.5 17 0M3.5 14.5c5-1.5 12-1.5 17 0M12 3c-2.5 3-2.5 15 0 18"/></svg>'
+  hand: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3.5 9.5c5 1.5 12 1.5 17 0M3.5 14.5c5-1.5 12-1.5 17 0M12 3c-2.5 3-2.5 15 0 18"/></svg>',
+  body: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 10v4M6.5 6.5v11M17.5 6.5v11M21 10v4M6.5 12h11"/></svg>'
 };
 const CATS = [
   { id: "math", name: "数学（授業・プリント）" },
   { id: "golf", name: "ゴルフ" },
-  { id: "hand", name: "ハンドボール" }
+  { id: "hand", name: "ハンドボール" },
+  { id: "body", name: "体づくり" }
 ];
 // repo: リポジトリ名 / pages: GitHub Pages があるか / tag: 補足 / old: 古い版
 const APPS = [
@@ -140,7 +142,9 @@ const APPS = [
   { cat:"hand", repo:"handbunsekikun3", name:"分析くん",        desc:"試合のシュート記録と分析（iPad 向け）。", date:"2026-07-28", tag:"版3" },
   { cat:"hand", repo:"handkansenkun2",  name:"観戦くん",        desc:"分析くんの観戦用の版。", date:"2026-07-28", tag:"版2" },
   { cat:"hand", repo:"handbunsekikun",  name:"分析くん",        desc:"分析くんの最初の版。", date:"2026-07-27", tag:"旧版", old:true },
-  { cat:"hand", repo:"handkansenkun",   name:"観戦くん",        desc:"観戦くんの最初の版。", date:"2026-07-27", tag:"旧版", old:true }
+  { cat:"hand", repo:"handkansenkun",   name:"観戦くん",        desc:"観戦くんの最初の版。", date:"2026-07-27", tag:"旧版", old:true },
+
+  { cat:"body", repo:"reforge",         name:"REFORGE",         desc:"筋トレ・有酸素・体組成を記録し、次のメニューを提案する。", date:"2026-12-31" }
 ];
 
 const COPY_ICON = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h9"/></svg>';
